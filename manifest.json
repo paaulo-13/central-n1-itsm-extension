@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Central N1 - Triagem e Despacho",
+  "version": "3.0.0",
+  "description": "Extração, sanitização (LGPD), roteamento multi-contrato e despacho assistido para Telegram com auditoria.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.telegram.org/*"
+  ],
+  "action": {
+    "default_title": "Despachar Chamado para Grupo N2 (Telegram)"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
